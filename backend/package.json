@@ -1,0 +1,11 @@
+{
+    "name": "notes-backend",
+    "version": "1.0.0",
+    "type": "module",
+    "scripts": {
+        "start": "node main.js"
+    },
+    "dependencies": {
+        "pg": "^8.23.1"
+    }
+}
